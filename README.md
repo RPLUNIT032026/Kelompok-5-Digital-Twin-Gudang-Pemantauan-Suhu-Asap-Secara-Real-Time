@@ -96,7 +96,7 @@ Detail lengkap ada di [System Design](docs/system-design.md).
 
 ## 👥 Tim
 
-| No | Nama | NIM | Akun GitHub | Fokus Sprint 1 |
+| No | Nama | NIM | Akun GitHub | Fokus peran |
 |:---:|---|:---:|---|---|
 | **1** | Muhammad Rizky Syaban | 240504081 | [@Iksyaban14](https://github.com/Iksyaban14) | Project Charter & Project Setup |
 | **2** | Muhammad Arby | 240504089 | [@Arby2464](https://github.com/Arby2464) | Product Backlog & System Design |
